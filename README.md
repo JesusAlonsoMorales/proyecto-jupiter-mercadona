@@ -7,6 +7,9 @@ equipo de 4.
 
 `Python (pandas, requests, BeautifulSoup)` · `Web scraping` · `Naive Bayes` · `Power BI` · `DAX` · `Power Query` · `TypeScript`
 
+📄 **[Informe ejecutivo](docs/Informe_ejecutivo_Mercadona.pdf)** (5 páginas: diagnóstico y propuestas) ·
+**[Memoria técnica](docs/Memoria_Proyecto_Jupiter.pdf)** (22 páginas: cada decisión y su justificación)
+
 > Trabajo académico. No tiene relación con Mercadona, Carrefour, Dia ni Consum.
 
 ---
