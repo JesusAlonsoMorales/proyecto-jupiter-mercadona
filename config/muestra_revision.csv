@@ -1,0 +1,151 @@
+﻿id_producto;id_supermercado;periodo;nombre;categoria_cruda;id_categoria_principal;categoria_principal;metodo_categoria;correcto
+VC4AECOMM-686789;M2;actual;Spray solar SPF30 Tan & Protect Piz Buin 150 ml.;cuidado_personal_e_higiene_cuidado_y_proteccion_corporal;20;Cuidado facial y corporal;nombre;si
+prod780062;M2;actual;Spray solar bruma facial SPF 50 Les Cosmétiques Sun Ultimate 75 ml.;cuidado_personal_e_higiene_cuidado_y_proteccion_corporal;20;Cuidado facial y corporal;nombre;si
+fprod1460155;M2;actual;Crema bombón Original Clesa sin gluten pack de 8 unidades de 125 g.;la_despensa_yogures_y_postres;11;Postres y yogures;categoria_por_sus_productos;si
+VC4AECOMM-220515;M2;actual;Sartén de Acero Vitrificado 20 cm CARREFOUR HOME Zen - Negro;drogueria_y_limpieza_menaje;-1;Fuera del surtido de Mercadona;mixta_tipo_no_vendido;si
+VC4AECOMM-697501;M2;actual;Barrita protéica de chocolate con cacahuetes Prozis 50 g.;la_despensa_alimentacion;9;Azúcar, caramelos y chocolate;nombre;si
+VC4AECOMM-591122;M2;actual;Lipton Ice Tea de mango y maracuyá botella 1 l.;bebidas_refrescos;18;Agua y refrescos;categoria_por_sus_productos;si
+522713698;M2;actual;Guisantes extra finos Bonduelle 465 g.;la_despensa_conservas_sopas_y_precocinados;14;Conservas, caldos y cremas;nombre;si
+VC4AECOMM-052589;M2;actual;Colgante WC tropical power Carrefour Expert 2 ud.;drogueria_y_limpieza_limpieza_bano_y_wc;26;Limpieza y hogar;categoria_por_sus_productos;si
+VC4AECOMM-615317;M2;actual;Caldo de pollo 100% natural Avecrem Gallina Blanca sin gluten 10 pastillas;la_despensa_conservas_sopas_y_precocinados;14;Conservas, caldos y cremas;nombre;si
+606402207;M2;actual;Ceras Alpino Surtidos 12 uds;drogueria_y_limpieza_papeleria;-1;Fuera del surtido de Mercadona;fuera_surtido;si
+VC4AECOMM-549447;M2;actual;Abrebotellas de Acero Inoxidable 10,5 cm SAN IGNACIO Odense;drogueria_y_limpieza_menaje;-1;Fuera del surtido de Mercadona;mixta_tipo_no_vendido;si
+VC4AECOMM-756004;M2;actual;Aceitunas verdes rellenas de anchoa del Cantábrico Extra Carrefour 150 g.;la_despensa_aperitivos;15;Aperitivos;nombre;si
+prod65107;M2;actual;Crema de día antiedad Elasticity + Filler Eucerin 50 ml.;parafarmacia_cuidado_e_higiene_facial;20;Cuidado facial y corporal;nombre_reentrenado;si
+VC4AECOMM-563139;M2;actual;Mini galletitas al cacao Carrefour Classic 500 g.;la_despensa_desayuno;7;Cereales y galletas;nombre_reentrenado;si
+VC4AECOMM-645285;M2;actual;Cebolla granel Carrefour 1 kg aprox;frescos_verduras_y_hortalizas;1;Fruta y verdura;categoria_por_sus_productos;si
+VC4AECOMM-624764;M2;actual;Leche infantil para lactantes en polvo Nutribén Confort lata 800 g.;bebe_alimentacion_infantil;24;Bebé;nombre;si
+prod590083;M2;actual;After Shave bálsamo piel sensible Lea 125 ml.;cuidado_personal_e_higiene_afeitado;20;Cuidado facial y corporal;nombre;si
+VC4AECOMM-350244;M2;actual;Café molido Brasil Selección Arábica Illy Lata 250 g.;la_despensa_desayuno;8;Cacao, café e infusiones;nombre;si
+619501352;M2;actual;Vitamina C + Zinc sabor naranja Sanon 20 ud.;parafarmacia_complementos_alimenticios;18;Agua y refrescos;nombre_reentrenado;no
+prod1160265;M2;actual;Croissant Frankfurt Campofrio 1 ud;frescos_pan_y_bolleria_del_dia;4;Charcutería y quesos;nombre;si
+540202096;M2;actual;Schweppes de limón zero lata 33 cl.;bebidas_refrescos;18;Agua y refrescos;nombre;si
+538408217;M2;actual;Cerveza Estrella Galicia especial pack 24 latas 33 cl.;bebidas_cerveza;19;Bodega;nombre;si
+829041945;M2;actual;Snacks de pollo para gatos Catisfactions 180 g.;mascotas_gatos;25;Mascotas;nombre;si
+520663947;M2;actual;Crema facial de día FP15 con Q10 natural & creatina Q10 Power Antiarrugas + Firmeza Nivea 50 ml.;cuidado_personal_e_higiene_cuidado_y_proteccion_corporal;20;Cuidado facial y corporal;nombre;si
+720868078;M2;actual;Menu Aroma para Conejos Enanos 5 kg;mascotas_conejos_y_roedores;25;Mascotas;categoria_por_sus_productos;si
+a7a92a8bd1ee63abd0ea293df5060eff;M2;historico;Carrefour Comida para Roedores Snoby 500g;mascotas_conejos_y_roedores_pienso_para_conejos_y_rodeores;25;Mascotas;nombre;si
+69ff896d7d013b3c6ebe7404549d5f09;M2;historico;Champú Familiar para cabello normal Revlon Flex 650 ml.;perfumeria_e_higiene_cabello_champus;21;Cuidado del cabello;nombre;si
+15a010933ebc10a620c94044696dbbed;M2;historico;Maquina de afeitar y perfilar King C Gillette 1 ud.;perfumeria_e_higiene_depilacion_y_afeitado_maquinillas_y_recambios;20;Cuidado facial y corporal;nombre;si
+43c5ec740a88a2b83cc2dc19a0dcbabf;M2;historico;Lomo ibérico de cebo 50% raza ibérica loncheado Carrefour Calidad y Origen 100 g;productos_frescos_charcuteria_chorizo_lomo_y_otros;4;Charcutería y quesos;nombre;si
+b814a61f31b40467809894de4834c45b;M2;historico;Cubo de Basura ROTHO Carbono 20 l - Decorado;limpieza_y_hogar_utensilios_de_limpieza_cubos_de_basura;26;Limpieza y hogar;nombre;si
+84440041c2c45a83386e05fb1ff09c28;M2;historico;Merluza empanada Olav's 280 g;productos_frescos_pescaderia_preparados_y_elaborados_de_pescado_y_marisco;17;Congelados;nombre;si
+d975dd7b21ce7aa13bf94a3c3c46bbae;M2;historico;Agua de limpieza micelar ecológica Corine de Farme Baby 500 ml.;bebe_perfumeria_e_higiene_bastoncillos_algodon_y_sueros;20;Cuidado facial y corporal;nombre_reentrenado;si
+2c5a0874293b6b32e60952c619c8ad26;M2;historico;Confitura de albaricoque Hero 345 g.;la_despensa_dulce_y_desayuno_mermeladas_membrillos_y_compotas;9;Azúcar, caramelos y chocolate;nombre;si
+fa8dabf404b54eff32d74defb5d6f277;M2;historico;Crema de pies absorción inmediata para pieles secas Neutrogena 100 ml.;parafarmacia_cuidado_corporal_cremas_y_lociones;20;Cuidado facial y corporal;nombre;si
+d18007e2234fd819c1dced7d289f652e;M2;historico;Sardinillas en aceite de oliva virgen extra Javimar 81 g.;la_despensa_conservas_sopas_y_precocinados_conservas_de_pescado_y_marisco;14;Conservas, caldos y cremas;nombre;si
+92ff8caa337fa915a3fd6e119ff3a37f;M2;historico;Cerveza Coronita botella 35,5 cl.;bebidas_cerveza_rubia;19;Bodega;nombre;si
+c459c9dc2a6806ebbe1917171b9eff7f;M2;historico;Tarrito de verduritas con ternera desde 6 meses ecológico Carrefour Baby Bio pack de 2 unidades de 200 g;bebe_alimentacion_infantil_tarritos_y_platos_preparados;24;Bebé;nombre;si
+97b346e810f89abe20219ca532793b35;M2;historico;Pizza de salami, mozzarella y pesto Ristorante Dr. Oetker 360 g.;la_despensa_conservas_sopas_y_precocinados_pizzas;4;Charcutería y quesos;nombre;no
+3478af58ef32aed77b2033f2c531c726;M2;historico;Papel de aluminio Albal 100 metros.;limpieza_y_hogar_conservacion_de_alimentos_papel_de_aluminio;26;Limpieza y hogar;nombre;si
+25b187c7b7c31d2ce41dea286d17b22b;M2;historico;Paté de aceitunas a las finas hierbas De Nuestra Tierra 100 g.;productos_frescos_charcuteria_foie_pates_y_sobrasadas;4;Charcutería y quesos;nombre;si
+d5c7618124c76a0b05a018776fa9acea;M2;historico;Kéfir de leche de vaca 0% MG ecológica Carrefour Bio 420 g.;la_despensa_yogures_y_postres_yogures_griegos_y_enriquecidos;11;Postres y yogures;categoria_por_sus_productos;si
+a9698c38c6799321751faf77597f2c68;M2;historico;Crema suavizante suaviza y desenreda Nelly 1000 ml.;perfumeria_e_higiene_cabello_acondicionadores;26;Limpieza y hogar;nombre;si
+ed2397b2414a9aaa99e5d8d660656a6f;M2;historico;Fregasuelos aroma pino Essential Carrefour 1,5 l.;limpieza_y_hogar_productos_para_toda_la_casa_suelos;26;Limpieza y hogar;categoria_por_sus_productos;si
+3601720e0f3f3096b6140aa0fdef1eee;M2;historico;Fanta de naranja zero azúcares añadidos pack 2 botellas 2 l.;bebidas_refrescos_sabores_con_gas;18;Agua y refrescos;categoria_por_sus_productos;si
+bc4a90e8e665b87e699b97dd2cbebb32;M2;historico;Gelatina sabor limón Jellies Carrefour sin gluten pack de 6 unidades de 100 g.;la_despensa_yogures_y_postres_gelatina;5;Panadería y pastelería;nombre;si
+ecdce56d6129ce2a59da6bed257975ea;M2;historico;Exprimidor Eléctrico Bluesky BCJ301-16;limpieza_y_hogar_bazar_pequeno_electrodomestico;-1;Fuera del surtido de Mercadona;fuera_surtido;si
+f04ccd4ac93adf623ac866b750cc8add;M2;historico;Corazones de palmitos ecológicos Carrefour Bio 250 g.;la_despensa_conservas_sopas_y_precocinados_conservas_de_vegetales;14;Conservas, caldos y cremas;nombre;si
+f27220ccccd77f1803ae1c659979b9d2;M2;historico;Semillas de lino ecológicas molidas Linwoods sin gluten 200 g.;la_despensa_alimentacion_semillas;5;Panadería y pastelería;nombre;si
+4d141615812e03e39a6a836010b51e6c;M2;historico;Cepillo de tinte para el pelo Ponette 1 ud.;perfumeria_e_higiene_cabello_cepillos_peines_y_accesorios;21;Cuidado del cabello;nombre_reentrenado;si
+3e57868f7f20540bb5a6ab24989d02c8;M2;historico;Bizcocho mármol 400 g;productos_frescos_panaderia_bolleria_y_pasteleria_bolleria_tradicional;5;Panadería y pastelería;nombre;si
+dia_46a6784e5a70;M3;actual;Judías verdes finas Bonduelle 360 g;verduras;14;Conservas, caldos y cremas;nombre_reentrenado;si
+dia_201ea1a49127;M3;actual;Golosinas lenguas mix Chupa Chups 115 g;cafe_cacao_e_infusiones;9;Azúcar, caramelos y chocolate;nombre;si
+dia_4452ec5297f8;M3;actual;Ratatouille Bonduelle 375 g;aperitivos_patatas_fritas_y_frutos_secos;14;Conservas, caldos y cremas;categoria_por_sus_productos;si
+dia_0dc3900ab4ab;M3;actual;Caldo de cocido Gallina Blanca 1 L;aperitivos_patatas_fritas_y_frutos_secos;14;Conservas, caldos y cremas;nombre;si
+dia_3a19939e7f03;M3;actual;Yerba mate Playadito 250 g;conservas_caldos_y_platos_preparados;8;Cacao, café e infusiones;categoria_por_sus_productos;si
+dia_7bf654befc51;M3;actual;Aquarius de naranja 9 x 330 ml;agua_y_refrescos_bebidas_isotonicas_y_deportivas;18;Agua y refrescos;nombre;si
+dia_f6f54c99088f;M3;actual;Dulce de leche Mardel 450 g;cafe_cacao_e_infusiones;9;Azúcar, caramelos y chocolate;categoria_por_sus_productos;si
+dia_82668d72cd7c;M3;actual;Leche entera Asturiana botella 2.2 L;huevos_leche_y_mantequilla;6;Huevos, leche y mantequilla;nombre;si
+dia_a08cbd7d1124;M3;actual;Yogur con frutas Dia Láctea 8 x 125 g;yogures_y_postres;11;Postres y yogures;nombre;si
+dia_e9d2eb26091b;M3;actual;Mozzarella di bufala campana D.O.P. Dia Selección Mundial 125 g;quesos;4;Charcutería y quesos;nombre;si
+dia_c6e7bec469c4;M3;actual;Café molido mezcla Saimaza 250 g;conservas_caldos_y_platos_preparados;8;Cacao, café e infusiones;nombre;si
+dia_9b665971862d;M3;actual;Refresco de té al melocotón zero Dia Upss 1.5 L;agua_y_refrescos_te_frio;18;Agua y refrescos;nombre;si
+dia_677ab56c8406;M3;actual;Maíz dulce Bonduelle 3 x 140 g;aperitivos_patatas_fritas_y_frutos_secos;14;Conservas, caldos y cremas;categoria_por_sus_productos;si
+dia_71fad791086e;M3;actual;Cerveza 0,0% alcohol Heineken pack 24 x 33 cl;cervezas;19;Bodega;nombre;si
+dia_26b8992bd960;M3;actual;Agua mineral Aquabona 500 ml;agua_refrescos_y_zumos;18;Agua y refrescos;nombre;si
+dia_764e0202822d;M3;actual;Chocolate con leche con galleta Dia Temptation 100 g;cafe_cacao_e_infusiones;7;Cereales y galletas;nombre;si
+dia_47f6eaa0e2a1;M3;actual;Empanadilla de pisto El Molino de Dia 105 g;panaderia;5;Panadería y pastelería;nombre;si
+dia_863f0689f9e8;M3;actual;Salchichas viena de pollo Dia Funky Frank 200 g;charcuteria_salchichas;4;Charcutería y quesos;nombre;si
+dia_22624a31c3ed;M3;actual;Tónica Dia Toni Tónico pack 8 x 330 ml;agua_refrescos_y_zumos;18;Agua y refrescos;nombre;si
+dia_89f846ca5f12;M3;actual;Sopa juliana Trevijano 100 g;aperitivos_patatas_fritas_y_frutos_secos;14;Conservas, caldos y cremas;categoria_por_sus_productos;si
+dia_3db817348533;M3;actual;Atún en aceite de girasol Dia Mari Marinera 3 x 52 g;conservas_caldos_y_cremas_atun_y_bonito;14;Conservas, caldos y cremas;categoria_por_sus_productos;si
+dia_57cabe7ca4ab;M3;actual;Napolitana mixta El Molino de Dia 150 g;panaderia;5;Panadería y pastelería;nombre;si
+dia_d5eae18a1faf;M3;actual;Salsa tikka masala Maggi 340 g;aceites_vinagres_y_salsas;12;Aceite, especias y salsas;nombre;si
+dia_eb541dfbf86d;M3;actual;Refresco de té sabor sandía zero Dia Upss 1.5 L;agua_y_refrescos_te_frio;18;Agua y refrescos;nombre;si
+dia_2c585daf4aa2;M3;actual;Vino blanco verdejo Blume 75 cl;cervezas;19;Bodega;nombre;si
+1d0e946dfdfc56aceee1e5b78356a6cc;M3;historico;CALVO mejillones en escabeche 14/19 piezas lata 69  grs;despensa_conservas_conservas_de_pescado;14;Conservas, caldos y cremas;nombre;si
+e86ba655a760ee12ea2d746eb965f05a;M3;historico;BONTE tónico facial pata todo tipo de piel bote 250ml;cuidado_personal_cuidado_corporal_limpieza_facial;20;Cuidado facial y corporal;nombre;si
+86558913fc53477408db88610779c981;M3;historico;YATP brocha multifunción face blender brush 1 ud;cuidado_personal_cuidado_corporal_cosmetica;22;Maquillaje;nombre;si
+9518a624821505a969d9326366089594;M3;historico;DANONE DANACOL yogur líquido tropical pack 6 unidades 100 g;despensa_lacteos_y_huevos_yogures;11;Postres y yogures;nombre;si
+ad01fa2d5dc5438e890e91c51c72ad78;M3;historico;Manzana Opal bandeja 700 gr;frescos_frutas_manzanas;1;Fruta y verdura;categoria_por_sus_productos;si
+93fe666afe117598fd7a9c9852f27e77;M3;historico;BONTE gel de ducha aceite de argán nutritivo bote 750 ml;cuidado_personal_bano_e_higiene_personal_geles_de_duchas_y_esponjas;20;Cuidado facial y corporal;nombre;si
+a0bf45ef5433a4a9ba487e4e0c4d901a;M3;historico;JOLCA aceitunas verdes rellenas de vermut lata 150 gr;despensa_aperitivos;15;Aperitivos;nombre;si
+e04fb6192e6354bfa6873b9ab1be6665;M3;historico;LEGADO paleta de cebo ibérico 50% raza ibérica corte a lascas sobre 90 gr;frescos_charcuteria_y_quesos_curados;4;Charcutería y quesos;nombre;si
+1e600e32b139672f625b8615bcc7b70e;M3;historico;DIA paleta cocida en lonchas sobre 2 x  110 gr;al_dia_charcuteria_y_quesos_cocidos;4;Charcutería y quesos;nombre;si
+7e725af28fb54b146589a7fafe657de7;M3;historico;SELECCIÓN DE DIA alas enteras de pollo formato familiar bandeja (peso aprox. 1.1 Kg);al_dia_carne_pollo;3;Carne;nombre;si
+620a35f0c8419c04d4d7a441c1fc2a5c;M3;historico;DERMATINA aceite de rosa mosqueta 100% vegetal bote 15 ml;cuidado_personal_cuidado_corporal_hidratacion_corporal;20;Cuidado facial y corporal;nombre;si
+0ee379c24e3b2922e4c1a6e4cae2562c;M3;historico;DIA TEMPTATION helado sorbete de mango barqueta 600 gr;congelados_helados;17;Congelados;nombre;si
+b9460278d41c3d0ab6c705f5b3251e04;M3;historico;Pera ercolini bandeja 500 gr;frescos_frutas_peras;1;Fruta y verdura;departamento;si
+bae3cf8e9383c0a9080141e1b196b806;M3;historico;TROLLI golosinas choco bananas bolsa 100 gr;despensa_desayunos_y_dulces_caramelos_chicles_y_golosinas;9;Azúcar, caramelos y chocolate;nombre;si
+508c4dca5c3a932c5f6aeec937ad4014;M3;historico;REPOSTERIA PORTA plum cake integral de frutas y pasas envase 180 gr;despensa_desayunos_y_dulces_bolleria;5;Panadería y pastelería;categoria_por_sus_productos;si
+73ac34071b48173efe64c4839429fcc9;M3;historico;DIA NUESTRA ALACENA taco de jamón curado pieza 300 gr;frescos_charcuteria_y_quesos_curados;4;Charcutería y quesos;nombre;si
+11e8be7cd8ea9c1d4e1c3091c55c3855;M3;historico;HALLS caramelo sabor cítricos vitamina C paquete 2 uds 64 gr;despensa_desayunos_y_dulces_caramelos_chicles_y_golosinas;9;Azúcar, caramelos y chocolate;nombre;si
+8e9a410998cc940a5eadd4943ed67b46;M3;historico;BONTE desodorante fresh care spray 200 ml;cuidado_personal_bano_e_higiene_personal_desodorantes;20;Cuidado facial y corporal;nombre;si
+197c421e97cdf1b72208aebdd6779989;M3;historico;DIA volantinas queso sobre 145 gr;despensa_pastas_harinas_y_masas_pastas;4;Charcutería y quesos;nombre_reentrenado;si
+3aa272069f27ab91af3930cdd471bdfc;M3;historico;BONTE colonia be in love fragancia oriental-floral frasco 100 ml;cuidado_personal_bano_e_higiene_personal_colonias;20;Cuidado facial y corporal;nombre;si
+d0d24e4f2a87bd9ecf3fcceea755d834;M3;historico;Melocotón rojo cesta 750 gr;frescos_frutas_frutas_de_temporada;1;Fruta y verdura;categoria_por_sus_productos;si
+34e4bf6c79f6bc6b1022654cd5ddf721;M3;historico;ROC fluido antiflacidez reafirmante tubo 40 ml;cuidado_personal_cuidado_corporal_crema_facial;20;Cuidado facial y corporal;categoria_por_sus_productos;si
+597b2522c56cc27d760aa80b22833b49;M3;historico;ASEVI suavizante concentrado sensitif botella 60 lv;cuidado_del_hogar_cuidado_de_la_ropa;26;Limpieza y hogar;nombre;si
+c80a0708ad1a6a0175eab3b5457fb802;M3;historico;DIA ZUMOSFERA néctar de melocotón light pack 6 unidades 200 ml;bebidas_zumos;10;Zumos;nombre;si
+2f016a47953f4b872d39ed0cfe2b2198;M3;historico;Caldo desgrasado de carne estuche 12 pastillas;despensa_sopas_caldos;14;Conservas, caldos y cremas;nombre;si
+98467;M4;actual;Cebolla Tierna Manojo Peso Aproximado 300 gr 0,3 Kg;frescos_verduras_cebollas_ajos_y_puerros;1;Fruta y verdura;nombre_reentrenado;si
+7394984;M4;actual;Tortilla de Camarón 350 Gr;congelados_y_helados_platos_preparados_base_pescado;16;Pizzas y platos preparados;nombre_y_regla_coinciden;si
+7197705;M4;actual;Vino Tinto Ecológico D.O. Valencia 0,75 L;bebidas_vinos_tinto_otras_do;19;Bodega;nombre;si
+7464043;M4;actual;Gel de Baño Nutritivo  con Oliva 800 ml;cuidado_personal_higiene_corporal_gel_de_bano;20;Cuidado facial y corporal;nombre;si
+7424716;M4;actual;Merluza Empanada Horneable 600 Gr;congelados_y_helados_pescados_y_mariscos_pescado_congelado;17;Congelados;nombre;si
+7420839;M4;actual;Snack Fuet Extra 80 Gr;frescos_charcuteria_embutidos;4;Charcutería y quesos;categoria_por_sus_productos;si
+7482792;M4;actual;Crema de Día Antiarrugas Expert 50 ml;cuidado_personal_cuidado_facial_hidratacion;20;Cuidado facial y corporal;nombre;si
+7078587;M4;actual;Cacao Soluble 500 Gr;despensa_desayuno_dulces_y_cafe_cacao_y_cereales_solubles;8;Cacao, café e infusiones;nombre;si
+142752;M4;actual;Porción de Salmón;frescos_pescaderia_pescado_azul;2;Marisco y pescado;nombre_y_regla_coinciden;si
+1522804;M4;actual;Ginebra 0,7 L;bebidas_licores_ginebra;19;Bodega;nombre;si
+308726;M4;actual;Refresco Lima Limón Zero Lata 0,33 L;bebidas_refrescos_limon_y_lima_limon;18;Agua y refrescos;nombre;si
+7280415;M4;actual;Papel Cocina Megarrollo 3 U;drogueria_y_limpieza_celulosa_papel_de_cocina;26;Limpieza y hogar;nombre;si
+7373707;M4;actual;Sidra Natural 0,7 L;bebidas_cavas_y_sidras;19;Bodega;categoria_por_sus_productos;si
+7435022;M4;actual;Sérum Spray Método Rizos 150 ml;cuidado_personal_cuidado_del_cabello_serums_aceites_y_otros;21;Cuidado del cabello;nombre_reentrenado;si
+7327935;M4;actual;Cereales Estrellitas 270 Gr;despensa_desayuno_dulces_y_cafe_cereales_y_barritas;7;Cereales y galletas;nombre;si
+7297567;M4;actual;Natillas con Sorpresa 70 Gr;despensa_lacteos_y_huevos_postres;11;Postres y yogures;nombre;si
+7373264;M4;actual;Maquinilla Depilación Breeze 3 Hojas 1 U;cuidado_personal_depilacion_maquinillas_y_recambios;20;Cuidado facial y corporal;nombre;si
+7463289;M4;actual;Queso Maasdam Lonchas Corte Fresco 100 Gr;frescos_quesos_en_lonchas;4;Charcutería y quesos;nombre;si
+7381762;M4;actual;Ambientador Fresh Matic Ropa Limpia Recambio 1 U;drogueria_y_limpieza_ambientadores_electricos_y_automaticos;26;Limpieza y hogar;nombre;si
+7433568;M4;actual;Chips de Verduras Mikso Bolsa 85 Gr;despensa_aperitivos_y_frutos_secos_snacks_y_otros_aperitivos;25;Mascotas;nombre;si
+7416063;M4;actual;Miel Eucalipto Dosificador 500 Gr;despensa_desayuno_dulces_y_cafe_mermeladas_confituras_y_miel;9;Azúcar, caramelos y chocolate;categoria_por_sus_productos;si
+7397466;M4;actual;Crema Sérum Vitamina C FP25 Antimanchas 50 ml;cuidado_personal_cuidado_facial_hidratacion;20;Cuidado facial y corporal;nombre;si
+7458862;M4;actual;Guantes Desechables Nitrilo Talla L 20 U;drogueria_y_limpieza_accesorios_y_utensilios_limpieza_guantes_domesticos;26;Limpieza y hogar;nombre;si
+7267516;M4;actual;Cepillo Dental Suave Accion Completa 1 U;cuidado_personal_higiene_bucal_cepillos_de_dientes;20;Cuidado facial y corporal;nombre;si
+7362168;M4;actual;Laca de Uñas Nº19 Gel Effect 1 U;cuidado_personal_maquillaje_unas;20;Cuidado facial y corporal;nombre;si
+7433063;M4;actual;Tostadas Sarraceno 0% Azúcares Añadidos 100 Gr;despensa_panes_y_tostadas_tostadas_y_minibiscotes;5;Panadería y pastelería;categoria_por_sus_productos;si
+7413776;M4;actual;Galletas Pick Up! Rellenas de Chocolate 4 x 28 Gr;despensa_desayuno_dulces_y_cafe_galletas;7;Cereales y galletas;nombre;si
+7469018;M4;actual;Cono de Golosinas 70 Gr;despensa_desayuno_dulces_y_cafe_chicles_caramelos_y_gominolas;9;Azúcar, caramelos y chocolate;nombre;si
+7424166;M4;actual;Galleta Dinosaurus Chocolate con Leche 255 Gr;despensa_desayuno_dulces_y_cafe_galletas;7;Cereales y galletas;nombre;si
+360347;M4;actual;Valencianas 12 Unidades 350 Gr;despensa_desayuno_dulces_y_cafe_bolleria_industrial_y_pastelitos;5;Panadería y pastelería;categoria_por_sus_productos;si
+7363158;M4;actual;Café Intenso 20 Cápsulas 20 U;despensa_desayuno_dulces_y_cafe_cafe_y_capsulas;8;Cacao, café e infusiones;nombre;si
+7289929;M4;actual;Vino Tinto D.O. Valencia 0,75 L;bebidas_vinos_tinto_otras_do;19;Bodega;nombre;si
+7469294;M4;actual;Suavizante Concentrado Cielo Azul 55 Lv;drogueria_y_limpieza_cuidado_ropa_suavizante;26;Limpieza y hogar;nombre;si
+7480387;M4;actual;Tarallini con AOVE Sabor Clásico 250 Gr;despensa_panes_y_tostadas_rosquilletas_picos_y_snacks;5;Panadería y pastelería;categoria_por_sus_productos;si
+7088151;M4;actual;Loción Piel Extra Seca Intensiva 400 ml;cuidado_personal_cuidado_corporal_body_lociones;20;Cuidado facial y corporal;nombre;si
+294439;M4;actual;Vitalínea 0%0% Sabor Fresa 4 x 120 Gr;despensa_lacteos_y_huevos_yogures;11;Postres y yogures;categoria_por_sus_productos;si
+7415599;M4;actual;Pechuga de Pavo Lonchas Finas 115 Gr;frescos_charcuteria_cocido;4;Charcutería y quesos;nombre;si
+7022643;M4;actual;Rosquilletas Cereales Plus 80 Gr;despensa_panes_y_tostadas_rosquilletas_picos_y_snacks;5;Panadería y pastelería;categoria_por_sus_productos;si
+4461810;M4;actual;Apio Verde Manojo Peso Aproximado 600 gr 0,6 Kg;frescos_verduras_otras_verduras;1;Fruta y verdura;nombre_reentrenado;si
+7387541;M4;actual;Pisto Verdura c/Tomate 450 Gr;congelados_y_helados_platos_preparados_salteados_y_revueltos;14;Conservas, caldos y cremas;nombre;si
+7341118;M4;actual;Borrador Corrector 08 Multiusos 1 U;cuidado_personal_maquillaje_rostro;22;Maquillaje;nombre;si
+7230071;M4;actual;Pasta Fresca Huerta Calabaza y Cebolla 250 Gr;despensa_arroz_pastas_legumbres_pastas;13;Arroz, legumbres y pasta;nombre;si
+7395192;M4;actual;Laca Uñas Ultra HDSnap Red nad Real 1 U;cuidado_personal_maquillaje_unas;20;Cuidado facial y corporal;categoria_por_sus_productos;si
+7366474;M4;actual;Crema de Vinagre Módena 250 ml;despensa_conservas_aceites_y_condimentos_aceite_y_vinagre;12;Aceite, especias y salsas;nombre;si
+7395523;M4;actual;Aftersun Hidratante 400 ml;cuidado_personal_cuidado_corporal_body_lociones;20;Cuidado facial y corporal;nombre;si
+7464428;M4;actual;Champú Glycolic Gloss 400 ml;cuidado_personal_cuidado_del_cabello_champu;21;Cuidado del cabello;categoria_por_sus_productos;si
+7119451;M4;actual;Actimel Líquido 0%0% Natural pack de 12 12 x 100 Gr;despensa_lacteos_y_huevos_yogures;11;Postres y yogures;nombre;si
+7101327;M4;actual;Pizza Casa Di Mama Prosciutto 405 Gr;congelados_y_helados_pizza_y_bases_congeladas_pizza_congelada;16;Pizzas y platos preparados;nombre;si
+7455186;M4;actual;Café Espresso Lungo 20 Cápsulas 20 U;despensa_desayuno_dulces_y_cafe_cafe_y_capsulas;8;Cacao, café e infusiones;nombre;si
+320754;M4;actual;Vino Blanco de Mesa Brik 1 L;bebidas_vinos_blanco_mesa;19;Bodega;nombre;si

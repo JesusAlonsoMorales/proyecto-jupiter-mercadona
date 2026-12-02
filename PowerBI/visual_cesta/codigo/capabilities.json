@@ -1,0 +1,35 @@
+{
+    "dataRoles": [
+        { "displayName": "Tipo de producto", "name": "tipo", "kind": "Grouping" },
+        { "displayName": "Pasillo", "name": "pasillo", "kind": "Grouping" },
+        { "displayName": "Unidad", "name": "unidad", "kind": "Grouping" },
+        { "displayName": "Supermercado", "name": "supermercado", "kind": "Grouping" },
+        { "displayName": "Precio compra típica", "name": "precioTipica", "kind": "Measure" },
+        { "displayName": "Precio marca blanca", "name": "precioMarcaBlanca", "kind": "Measure" },
+        { "displayName": "Precio más barato", "name": "precioMinimo", "kind": "Measure" }
+    ],
+    "dataViewMappings": [
+        {
+            "conditions": [
+                { "tipo": { "max": 1 }, "pasillo": { "max": 1 }, "unidad": { "max": 1 }, "supermercado": { "max": 1 },
+                  "precioTipica": { "max": 1 }, "precioMarcaBlanca": { "max": 1 }, "precioMinimo": { "max": 1 } }
+            ],
+            "table": {
+                "rows": {
+                    "select": [
+                        { "for": { "in": "tipo" } },
+                        { "for": { "in": "pasillo" } },
+                        { "for": { "in": "unidad" } },
+                        { "for": { "in": "supermercado" } },
+                        { "for": { "in": "precioTipica" } },
+                        { "for": { "in": "precioMarcaBlanca" } },
+                        { "for": { "in": "precioMinimo" } }
+                    ],
+                    "dataReductionAlgorithm": { "top": { "count": 2000 } }
+                }
+            }
+        }
+    ],
+    "privileges": [],
+    "suppressDefaultTitle": true
+}

@@ -1,0 +1,23 @@
+id_regla,id_supermercado,patron,tipo,notas
+FS001,M2,^limpieza_y_hogar_papeleria_,fuera_surtido,Papeleria y oficina: sin productos equivalentes en Mercadona
+FS002,M2,^limpieza_y_hogar_bazar_(?:accesorios_de_bano|barbacoas_y_accesorios|bombillas_y_tubos|burletes|electricidad|herramientas|jardineria|linternas|memorias|pegamentos_y_siliconas|pellets|pequeno_electrodomestico)$,fuera_surtido,Bazar y bricolaje; bazar_pilas se deja fuera porque Mercadona si vende pilas
+FS003,M2,^limpieza_y_hogar_menaje_(?:sartenes_paelleras_y_wok_fondue_parrillas_grill_accesorios|ollas_cazos_y_accesorios|cuberteria|utensilios_de_cocina|accesorios_para_vino|jarras_y_filtros_de_agua|ordenacion)$,fuera_surtido,Menaje duradero; Mercadona solo tiene menaje desechable y recipientes de plastico
+FS004,M2,^mascotas_perros_(?:juguetes|comederos|collares_y_correas|cepillos)$,fuera_surtido,Accesorios de mascota; Mercadona vende comida e higiene (arena y collar antiinsectos)
+FS005,M2,^mascotas_peces_y_tortugas_accesorios_peces_y_tortugas$,fuera_surtido,Acuariofilia
+FS006,M2,^perfumeria_e_higiene_bienestar_sexual_estimuladores$,fuera_surtido,Mercadona si vende preservativos (otra categoria) pero no estimuladores
+FS007,M2,^parafarmacia_botiquin_(?:gafas_presbicia|lentillas_y_sueros)$,fuera_surtido,Optica
+FS008,M2,^la_despensa_cestas_y_lotes_(?:cestas_de_navidad|lotes_de_jamon)$,fuera_surtido,Lotes de regalo compuestos; no comparables por precio con un producto de Mercadona
+FS009,M3,^soy_solidario_,fuera_surtido,Donaciones: no son productos
+FS010,M2,^limpieza_y_hogar_menaje_(?:hermeticos|cafeteras_y_accesorios|vajillas_y_vasos|manteleria)$,mixta,Mercadona vende la version desechable o de plastico (recipientes; filtros de cafe; vasos y platos de plastico; mantel de papel) pero no la duradera
+FS011,M2,^limpieza_y_hogar_cuidado_de_la_ropa_tendido_y_planchado$,mixta,Pinzas si; fundas y tablas de planchar no
+FS012,M2,^limpieza_y_hogar_bazar_automovil$,mixta,Ambientador de coche si; tratamientos de motor no
+FS013,M2,^mascotas_(?:perros_confort|gatos_accesorios_e_higiene|conejos_y_roedores_accesorios_e_higiene|pajaros_accesorios_e_higiene)$,mixta,Bolsas higienicas y collar antiinsectos si; transportines y collares decorativos no
+FS014,M2,^parafarmacia_botiquin_termometro_y_tensiometros$,mixta,Termometro digital si; tensiometros no
+FS015,M2,^bebe_embarazo_y_lactancia_discos_pezoneras_y_sacaleches$,mixta,Discos de lactancia probable; sacaleches no
+FS016,M3,^cuidado_del_hogar_bazar$,mixta,Velas de cumpleanos si; donaciones no
+FS017,M2,^drogueria_y_limpieza_papeleria$,fuera_surtido,Scrapeo 2026: papeleria (marcada -1 en la tabla de equivalencias de Carrefour)
+FS018,M2,^drogueria_y_limpieza_(?:menaje|bazar)$,mixta,Scrapeo 2026: vasos y cubiertos desechables o pilas si; menaje duradero o bricolaje no
+FS020,M2,^bebe_puericultura$|^bebe_embarazo_y_lactancia$,mixta,Scrapeo 2026: biberon y chupete si; sacaleches no
+FS021,M2,^cuidado_personal_e_higiene_bienestar_sexual$,mixta,Scrapeo 2026: preservativos si; estimuladores no
+FS022,M4,^bazar_promocionales,fuera_surtido,Consum 2026: menaje duradero promocional (sartenes; mandolinas; tablas de corte)
+FS023,M4,^bazar_menaje|^mascotas_accesorios,mixta,Consum 2026: bolsas de compra o collares repelentes si; sacacorchos; dispensadores o juguetes no

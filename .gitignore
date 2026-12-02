@@ -1,0 +1,8 @@
+desktop.ini
+data/raw/
+PowerBI/Versiones_anteriores/
+Claude outputs/
+node_modules/
+.tmp/
+dist/
+.ipynb_checkpoints/

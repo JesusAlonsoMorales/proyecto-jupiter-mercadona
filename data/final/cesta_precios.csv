@@ -1,0 +1,117 @@
+﻿tipo;pasillo;unidad;id_supermercado;precio_tipica;precio_marca_blanca;precio_minimo
+Patatas;Fruta y verdura;kg;M1;1,9;1,9;1,0
+Patatas;Fruta y verdura;kg;M2;1,765;1,765;0,99
+Patatas;Fruta y verdura;kg;M3;1,89;1,89;0,87
+Patatas;Fruta y verdura;kg;M4;1,9;1,9;1,06
+Tomates;Fruta y verdura;kg;M1;2,4;2,4;2,0
+Tomates;Fruta y verdura;kg;M2;3,825;3,825;2,39
+Tomates;Fruta y verdura;kg;M3;3,985;3,985;2,99
+Tomates;Fruta y verdura;kg;M4;3,445;3,445;2,25
+Manzanas;Fruta y verdura;kg;M1;2,4;2,4;1,8
+Manzanas;Fruta y verdura;kg;M2;3,99;3,99;2,99
+Manzanas;Fruta y verdura;kg;M3;1,99;1,99;1,89
+Manzanas;Fruta y verdura;kg;M4;2,685;2,685;1,99
+Pechuga de pollo;Carne y charcutería;kg;M1;7,3;7,3;5,8
+Pechuga de pollo;Carne y charcutería;kg;M2;8,515;8,26;6,49
+Pechuga de pollo;Carne y charcutería;kg;M3;7,89;7,89;6,49
+Pechuga de pollo;Carne y charcutería;kg;M4;7,7;7,7;6,95
+Salchichas;Carne y charcutería;kg;M1;5,11;4,875;2,56
+Salchichas;Carne y charcutería;kg;M2;7,31;8,035;3,8
+Salchichas;Carne y charcutería;kg;M3;5,0;3,37;2,56
+Salchichas;Carne y charcutería;kg;M4;6,75;5,43;2,73
+Jamón cocido;Carne y charcutería;kg;M1;11,25;7,8;2,98
+Jamón cocido;Carne y charcutería;kg;M2;14,89;14,89;9,3
+Jamón cocido;Carne y charcutería;kg;M3;10,0;9,875;4,6
+Jamón cocido;Carne y charcutería;kg;M4;13,9;10,75;5,56
+Jamón serrano;Carne y charcutería;kg;M1;21,21;21,21;9,56
+Jamón serrano;Carne y charcutería;kg;M2;28,935;28,935;21,14
+Jamón serrano;Carne y charcutería;kg;M3;19,88;19,73;17,45
+Jamón serrano;Carne y charcutería;kg;M4;22,2;18,49;10,22
+Chorizo;Carne y charcutería;kg;M1;11,0;11,0;7,29
+Chorizo;Carne y charcutería;kg;M2;16,64;16,64;7,87
+Chorizo;Carne y charcutería;kg;M3;10,38;9,635;8,45
+Chorizo;Carne y charcutería;kg;M4;15,9;8,89;7,29
+Leche entera;Lácteos y huevos;l;M1;1,22;1,04;0,96
+Leche entera;Lácteos y huevos;l;M2;1,79;1,79;0,96
+Leche entera;Lácteos y huevos;l;M3;1,185;1,04;0,96
+Leche entera;Lácteos y huevos;l;M4;1,29;1,095;0,96
+Leche semidesnatada;Lácteos y huevos;l;M1;1,13;0,97;0,84
+Leche semidesnatada;Lácteos y huevos;l;M2;1,195;1,09;0,84
+Leche semidesnatada;Lácteos y huevos;l;M3;1,105;0,84;0,84
+Leche semidesnatada;Lácteos y huevos;l;M4;1,15;1,15;0,83
+Huevos;Lácteos y huevos;ud;M1;0,28;0,28;0,22
+Huevos;Lácteos y huevos;ud;M2;0,268;0,2542;0,2183
+Huevos;Lácteos y huevos;ud;M3;0,2954;0,2725;0,2192
+Huevos;Lácteos y huevos;ud;M4;0,35;0,35;0,2192
+Yogur natural;Lácteos y huevos;kg;M1;1,4;1,4;1,33
+Yogur natural;Lácteos y huevos;kg;M2;1,88;1,88;1,4
+Yogur natural;Lácteos y huevos;kg;M3;1,4;1,4;1,39
+Yogur natural;Lácteos y huevos;kg;M4;2,07;1,5;1,43
+Mantequilla;Lácteos y huevos;kg;M1;9,8;9,8;8,2
+Mantequilla;Lácteos y huevos;kg;M2;19,16;19,16;8,2
+Mantequilla;Lácteos y huevos;kg;M3;13,9;13,9;8,2
+Mantequilla;Lácteos y huevos;kg;M4;15,4;15,4;8,2
+Queso rallado;Lácteos y huevos;kg;M1;8,125;8,125;4,75
+Queso rallado;Lácteos y huevos;kg;M2;16,98;10,25;7,9
+Queso rallado;Lácteos y huevos;kg;M3;11,27;10,01;8,0
+Queso rallado;Lácteos y huevos;kg;M4;16,67;8,39;5,82
+Nata para cocinar;Lácteos y huevos;l;M1;3,1;3,1;3,08
+Nata para cocinar;Lácteos y huevos;l;M2;6,5;6,5;5,35
+Nata para cocinar;Lácteos y huevos;l;M3;3,1;3,1;3,08
+Nata para cocinar;Lácteos y huevos;l;M4;5,95;5,95;3,08
+Pan de molde;Despensa;kg;M1;2,345;2,345;1,4
+Pan de molde;Despensa;kg;M2;4,975;2,385;1,33
+Pan de molde;Despensa;kg;M3;6,4;3,23;1,4
+Pan de molde;Despensa;kg;M4;4,375;2,22;1,4
+Arroz;Despensa;kg;M1;1,67;1,625;1,15
+Arroz;Despensa;kg;M2;2,09;1,6;1,2
+Arroz;Despensa;kg;M3;1,965;1,625;1,15
+Arroz;Despensa;kg;M4;2,74;1,69;1,2
+Pasta seca;Despensa;kg;M1;1,6;1,6;1,15
+Pasta seca;Despensa;kg;M2;2,88;1,78;1,1
+Pasta seca;Despensa;kg;M3;2,58;1,6;1,0
+Pasta seca;Despensa;kg;M4;2,5;1,6;1,15
+Garbanzos cocidos;Despensa;kg;M1;1,58;1,58;1,4
+Garbanzos cocidos;Despensa;kg;M2;5,535;3,57;2,0
+Garbanzos cocidos;Despensa;kg;M3;3,75;3,75;2,0
+Garbanzos cocidos;Despensa;kg;M4;3,57;3,57;2,0
+Aceite de oliva virgen extra;Despensa;l;M1;5,725;4,45;3,8
+Aceite de oliva virgen extra;Despensa;l;M2;8,625;7,225;4,44
+Aceite de oliva virgen extra;Despensa;l;M3;7,95;4,7;4,6
+Aceite de oliva virgen extra;Despensa;l;M4;8,425;8,1;4,27
+Tomate frito;Despensa;kg;M1;2,22;2,09;1,13
+Tomate frito;Despensa;kg;M2;3,68;3,145;1,08
+Tomate frito;Despensa;kg;M3;3,835;1,695;1,13
+Tomate frito;Despensa;kg;M4;4,08;2,22;1,15
+Mayonesa;Despensa;l;M1;4,17;3,515;2,4
+Mayonesa;Despensa;l;M2;6,45;6,45;2,4
+Mayonesa;Despensa;l;M3;6,73;6,73;3,09
+Mayonesa;Despensa;l;M4;5,875;2,78;2,67
+Atún claro en aceite;Despensa;kg;M1;11,25;11,25;8,75
+Atún claro en aceite;Despensa;kg;M2;21,96;13,93;12,02
+Atún claro en aceite;Despensa;kg;M3;27,44;27,44;13,61
+Atún claro en aceite;Despensa;kg;M4;21,76;17,88;11,7
+Café molido;Despensa;kg;M1;10,0;10,0;9,0
+Café molido;Despensa;kg;M2;16,4;16,4;8,98
+Café molido;Despensa;kg;M3;17,4;17,4;9,0
+Café molido;Despensa;kg;M4;16,68;13,8;10,0
+Cacao soluble;Despensa;kg;M1;6,695;5,25;4,69
+Cacao soluble;Despensa;kg;M2;8,35;8,35;6,72
+Cacao soluble;Despensa;kg;M3;5,24;5,24;4,39
+Cacao soluble;Despensa;kg;M4;7,515;4,94;4,69
+Agua mineral;Bebidas;l;M1;0,5;0,5;0,12
+Agua mineral;Bebidas;l;M2;0,52;0,25;0,18
+Agua mineral;Bebidas;l;M3;0,5;0,395;0,14
+Agua mineral;Bebidas;l;M4;0,58;0,29;0,12
+Zumo de naranja;Bebidas;l;M1;2,83;2,83;1,85
+Zumo de naranja;Bebidas;l;M2;2,69;2,69;1,85
+Zumo de naranja;Bebidas;l;M3;2,86;2,09;1,85
+Zumo de naranja;Bebidas;l;M4;2,13;2,1;1,49
+Refresco de cola;Bebidas;l;M1;1,2;1,06;0,4
+Refresco de cola;Bebidas;l;M2;2,26;2,26;1,06
+Refresco de cola;Bebidas;l;M3;1,06;0,73;0,4
+Refresco de cola;Bebidas;l;M4;1,16;1,16;0,4
+Cerveza;Bebidas;l;M1;1,67;1,67;0,79
+Cerveza;Bebidas;l;M2;2,705;2,705;0,79
+Cerveza;Bebidas;l;M3;2,42;0,95;0,91
+Cerveza;Bebidas;l;M4;2,71;2,71;0,79

@@ -1,0 +1,5 @@
+*.pbix binary
+*.pbiviz binary
+*.xlsx binary
+*.png binary
+*.pdf binary

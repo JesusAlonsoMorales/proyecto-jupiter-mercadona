@@ -1,0 +1,82 @@
+﻿categoria_cruda;id_supermercado;n_productos;sugerencia_especifica_id;sugerencia_especifica_nombre;sugerencia_departamento_id;sugerencia_departamento_nombre;id_categoria_elegido
+frescos_quesos;M2;167;;;;;4
+la_despensa_alimentacion;M2;167;;;;;12
+la_despensa_yogures_y_postres;M2;167;;;;;11
+la_despensa_dulce;M2;167;;;;;5
+la_despensa_conservas_sopas_y_precocinados;M2;167;;;;;14
+la_despensa_aperitivos;M2;166;;;;;15
+cuidado_personal_e_higiene_cuidado_del_cabello;M2;166;;;21.0;Cuidado del cabello;21
+frescos_charcuteria;M2;165;;;;;4
+la_despensa_desayuno;M2;165;;;;;8
+cuidado_personal_e_higiene_bano_e_higiene_corporal;M2;142;;;21.0;Cuidado del cabello;20
+la_despensa_panaderia_bolleria_y_pasteleria;M2;140;;;;;5
+cuidado_personal_e_higiene_cuidado_y_proteccion_corporal;M2;131;;;21.0;Cuidado del cabello;20
+la_despensa_lacteos;M2;129;;;;;6
+drogueria_y_limpieza_menaje;M2;128;;;26.0;Limpieza y hogar;26
+congelados_helados;M2;111;;;17.0;Congelados;17
+mascotas_gatos;M2;107;;;25.0;Mascotas;25
+bebidas_refrescos;M2;97;;;;;18
+frescos_carne;M2;94;;;;;3
+frescos_pan_y_bolleria_del_dia;M2;94;;;;;5
+bebidas_aguas_y_zumos;M2;93;;;;;10
+drogueria_y_limpieza_cuidado_de_la_ropa;M2;92;;;26.0;Limpieza y hogar;26
+bebidas_alcoholes;M2;87;;;;;19
+drogueria_y_limpieza_utensilios_de_limpieza;M2;71;;;26.0;Limpieza y hogar;26
+cuidado_personal_e_higiene_higiene_bucal;M2;71;;;21.0;Cuidado del cabello;20
+bebidas_cerveza;M2;70;;;;;19
+mascotas_perros;M2;70;;;25.0;Mascotas;25
+frescos_verduras_y_hortalizas;M2;58;;;;;1
+la_despensa_aceites_y_vinagres;M2;56;;;;;12
+frescos_pescado_y_marisco;M2;55;;;;;2
+parafarmacia_bebe;M2;55;;;23.0;Fitoterapia y parafarmacia;23
+congelados_rebozados_y_platos_preparados;M2;54;140.0;Pizzas y platos preparados / Platos preparados calientes;17.0;Congelados;17
+cuidado_personal_e_higiene_higiene_intima;M2;52;;;21.0;Cuidado del cabello;20
+parafarmacia_higiene_bucal;M2;49;;;23.0;Fitoterapia y parafarmacia;23
+drogueria_y_limpieza_ambientadores;M2;48;;;26.0;Limpieza y hogar;26
+parafarmacia_complementos_alimenticios;M2;47;;;23.0;Fitoterapia y parafarmacia;23
+drogueria_y_limpieza_limpieza_del_hogar;M2;45;;;26.0;Limpieza y hogar;26
+frescos_comida_preparada;M2;40;;;;;16
+cuidado_personal_e_higiene_cosmetica;M2;40;;;21.0;Cuidado del cabello;20
+congelados_pizzas_congeladas;M2;40;;;17.0;Congelados;17
+congelados_air_fryer;M2;40;;;17.0;Congelados;17
+drogueria_y_limpieza_limpieza_cocina;M2;39;;;26.0;Limpieza y hogar;26
+parafarmacia_botiquin;M2;39;;;23.0;Fitoterapia y parafarmacia;23
+frescos_frutas;M2;36;;;;;1
+cuidado_personal_e_higiene_depilacion;M2;32;;;21.0;Cuidado del cabello;20
+drogueria_y_limpieza_bazar;M2;31;;;26.0;Limpieza y hogar;26
+bebe_panales;M2;31;;;24.0;Bebé;24
+congelados_verduras_congeladas;M2;29;;;17.0;Congelados;17
+parafarmacia_cuidado_e_higiene_facial;M2;27;;;23.0;Fitoterapia y parafarmacia;20
+congelados_mariscos_congelados;M2;26;;;17.0;Congelados;17
+bebidas_licores_y_cremas;M2;25;;;;;19
+frescos_charcuteria_y_quesos_al_corte;M2;24;;;;;4
+bebidas_energeticas;M2;23;;;;;18
+bebidas_cava_champagne_y_espumosos;M2;23;;;;;19
+bebe_cuidado_e_higiene_infantil;M2;23;;;24.0;Bebé;24
+parafarmacia_cuidado_corporal;M2;23;;;23.0;Fitoterapia y parafarmacia;23
+parafarmacia_cuidado_del_cabello;M2;23;;;23.0;Fitoterapia y parafarmacia;23
+congelados_pescados_congelados;M2;22;;;17.0;Congelados;17
+cuidado_personal_e_higiene_bienestar_sexual;M2;17;;;21.0;Cuidado del cabello;20
+frescos_sushi_del_dia;M2;16;;;;;-1
+drogueria_y_limpieza_calzado;M2;16;;;26.0;Limpieza y hogar;26
+congelados_comidas_del_mundo;M2;16;;;17.0;Congelados;17
+drogueria_y_limpieza_insecticidas;M2;15;;;26.0;Limpieza y hogar;26
+drogueria_y_limpieza_papeleria;M2;15;;;26.0;Limpieza y hogar;-1
+cuidado_personal_e_higiene_afeitado;M2;15;;;21.0;Cuidado del cabello;20
+bebe_toallitas;M2;15;;;24.0;Bebé;24
+bebe_puericultura;M2;15;;;24.0;Bebé;24
+congelados_patatas;M2;12;;;17.0;Congelados;17
+bebidas_sidra;M2;10;;;;;19
+la_despensa_huevos;M2;8;;;;;6
+bebidas_sin_alcohol_nolo;M2;8;166.0;Bodega / Cerveza sin alcohol;;;-1
+congelados_salteados_congelados;M2;8;;;17.0;Congelados;17
+congelados_pulpo_calamar_y_sepia_congelados;M2;8;;;17.0;Congelados;17
+congelados_reposteria_y_panaderia;M2;8;;;17.0;Congelados;17
+mascotas_conejos_y_roedores;M2;8;;;25.0;Mascotas;25
+mascotas_pajaros;M2;8;;;25.0;Mascotas;25
+parafarmacia_proteccion_solar;M2;8;;;23.0;Fitoterapia y parafarmacia;23
+parafarmacia_cuidado_de_manos_y_pies;M2;8;;;23.0;Fitoterapia y parafarmacia;20
+bebe_embarazo_y_lactancia;M2;5;;;24.0;Bebé;24
+congelados_masas;M2;4;;;17.0;Congelados;17
+congelados_hielo;M2;3;;;17.0;Congelados;17
+mascotas_peces_y_tortugas;M2;3;;;25.0;Mascotas;25

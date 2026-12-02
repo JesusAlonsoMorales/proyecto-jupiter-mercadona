@@ -1,0 +1,178 @@
+﻿id_categoria,nombre,nivel,id_categoria_padre
+12,"Aceite, especias y salsas",0,
+112,"Aceite, vinagre y sal",1,12
+115,Especias,1,12
+116,"Mayonesa, ketchup y mostaza",1,12
+117,Otras salsas,1,12
+18,Agua y refrescos,0,
+156,Agua,1,18
+163,Isotónico y energético,1,18
+158,Refresco de cola,1,18
+159,Refresco de naranja y de limón,1,18
+161,Tónica y bitter,1,18
+162,Refresco de té y sin gas,1,18
+15,Aperitivos,0,
+135,Aceitunas y encurtidos,1,15
+133,Frutos secos y fruta desecada,1,15
+132,Patatas fritas y snacks,1,15
+13,"Arroz, legumbres y pasta",0,
+118,Arroz,1,13
+121,Legumbres,1,13
+120,Pasta y fideos,1,13
+9,"Azúcar, caramelos y chocolate",0,
+89,Azúcar y edulcorante,1,9
+95,Chicles y caramelos,1,9
+92,Chocolate,1,9
+97,Golosinas,1,9
+90,Mermelada y miel,1,9
+24,Bebé,0,
+216,Alimentación infantil,1,24
+219,Biberón y chupete,1,24
+218,Higiene y cuidado,1,24
+217,Toallitas y pañales,1,24
+19,Bodega,0,
+164,Cerveza,1,19
+166,Cerveza sin alcohol,1,19
+181,Licores,1,19
+174,Sidra y cava,1,19
+168,Tinto de verano y sangría,1,19
+170,Vino blanco,1,19
+173,Vino lambrusco y espumoso,1,19
+171,Vino rosado,1,19
+169,Vino tinto,1,19
+8,"Cacao, café e infusiones",0,
+86,Cacao soluble y chocolate a la taza,1,8
+81,Café cápsula y monodosis,1,8
+83,Café molido y en grano,1,8
+84,Café soluble y otras bebidas,1,8
+88,Té e infusiones,1,8
+3,Carne,0,
+46,Arreglos,1,3
+38,Aves y pollo,1,3
+47,Carne congelada,1,3
+37,Cerdo,1,3
+42,Conejo y cordero,1,3
+43,Embutido,1,3
+44,Hamburguesas y picadas,1,3
+40,Vacuno,1,3
+45,Empanados y elaborados,1,3
+7,Cereales y galletas,0,
+78,Cereales,1,7
+80,Galletas,1,7
+79,Tortitas,1,7
+4,Charcutería y quesos,0,
+48,Aves y jamón cocido,1,4
+52,Bacón y salchichas,1,4
+49,Chopped y mortadela,1,4
+51,Embutido curado,1,4
+50,Jamón serrano,1,4
+58,Paté y sobrasada,1,4
+54,"Queso curado, semicurado y tierno",1,4
+56,"Queso lonchas, rallado y en porciones",1,4
+53,"Queso untable, fresco y especialidades",1,4
+17,Congelados,0,
+147,Arroz y pasta,1,17
+148,Carne,1,17
+145,Fruta y verdura,1,17
+154,Helados,1,17
+155,Hielo,1,17
+150,Marisco,1,17
+149,Pescado,1,17
+151,Pizzas,1,17
+884,Rebozados,1,17
+152,Tartas y churros,1,17
+14,"Conservas, caldos y cremas",0,
+122,Atún y otras conservas de pescado,1,14
+123,Berberechos y mejillones,1,14
+127,Conservas de verdura y frutas,1,14
+130,Gazpacho y cremas,1,14
+129,Sopa y caldo,1,14
+126,Tomate,1,14
+21,Cuidado del cabello,0,
+201,Acondicionador y mascarilla,1,21
+199,Champú,1,21
+203,Coloración cabello,1,21
+202,Fijación cabello,1,21
+20,Cuidado facial y corporal,0,
+192,Afeitado y cuidado para hombre,1,20
+189,Cuidado corporal,1,20
+185,Cuidado e higiene facial,1,20
+191,Depilación,1,20
+188,Desodorante,1,20
+187,Gel y jabón de manos,1,20
+186,Higiene bucal,1,20
+190,Higiene íntima,1,20
+194,Manicura y pedicura,1,20
+196,Perfume y colonia,1,20
+198,Protector solar y aftersun,1,20
+23,Fitoterapia y parafarmacia,0,
+213,Fitoterapia,1,23
+214,Parafarmacia,1,23
+1,Fruta y verdura,0,
+27,Fruta,1,1
+28,Lechuga y ensalada preparada,1,1
+29,Verdura,1,1
+6,"Huevos, leche y mantequilla",0,
+77,Huevos,1,6
+72,Leche y bebidas vegetales,1,6
+75,Mantequilla y margarina,1,6
+26,Limpieza y hogar,0,
+226,Detergente y suavizante ropa,1,26
+237,"Estropajo, bayeta y guantes",1,26
+241,Insecticida y ambientador,1,26
+234,Lejía y líquidos fuertes,1,26
+235,Limpiacristales,1,26
+233,Limpiahogar y friegasuelos,1,26
+231,Limpieza baño y WC,1,26
+230,Limpieza cocina,1,26
+232,Limpieza muebles y multiusos,1,26
+229,Limpieza vajilla,1,26
+243,Menaje y conservación de alimentos,1,26
+238,Papel higiénico y celulosa,1,26
+239,Pilas y bolsas de basura,1,26
+244,Utensilios de limpieza y calzado,1,26
+22,Maquillaje,0,
+206,Bases de maquillaje y corrector,1,22
+207,Colorete y polvos,1,22
+208,Labios,1,22
+210,Ojos,1,22
+212,Pinceles y brochas,1,22
+2,Marisco y pescado,0,
+32,Marisco,1,2
+34,Pescado congelado,1,2
+31,Pescado fresco,1,2
+36,Salazones y ahumados,1,2
+25,Mascotas,0,
+222,Gato,1,25
+221,Perro,1,25
+225,Otros,1,25
+5,Panadería y pastelería,0,
+65,Bollería de horno,1,5
+66,Bollería envasada,1,5
+69,Harina y preparado repostería,1,5
+59,Pan de horno,1,5
+60,Pan de molde y otras especialidades,1,5
+62,Pan tostado y rallado,1,5
+64,"Picos, rosquilletas y picatostes",1,5
+68,Tartas y pasteles,1,5
+71,Velas y decoración,1,5
+16,Pizzas y platos preparados,0,
+897,Listo para Comer,1,16
+138,Pizzas,1,16
+140,Platos preparados calientes,1,16
+142,Platos preparados fríos,1,16
+11,Postres y yogures,0,
+105,Bífidus,1,11
+110,Flan y natillas,1,11
+111,Gelatina y otros postres,1,11
+106,Postres de soja,1,11
+103,Yogures desnatados,1,11
+109,Yogures griegos,1,11
+108,Yogures líquidos,1,11
+104,Yogures naturales y sabores,1,11
+107,Yogures y postres infantiles,1,11
+10,Zumos,0,
+99,Fruta variada,1,10
+100,Melocotón y piña,1,10
+143,Naranja,1,10
+98,Tomate y otros sabores,1,10

@@ -1,0 +1,161 @@
+﻿clave_producto,scrapeo,nombre,precio,referencia_actual,unidad_actual,referencia_correcta,unidad_correcta,motivo
+M2_VC4AECOMM-417384,agosto,AMBIENTADOR DE VARILLAS INFUSION NARANJA CANELA AMBAR BOTANIC 75 ML.,5.59,745.3,l,74.53,l,referencia x10 frente al tamaño del nombre
+M2_VC4AECOMM-417384,septiembre,AMBIENTADOR DE VARILLAS INFUSION NARANJA CANELA AMBAR BOTANIC 75 ML.,5.59,745.3,l,74.53,l,referencia x10 frente al tamaño del nombre
+M2_VC4AECOMM-703418,agosto,CREMA SOLAR ULTRA SERUM RELLENADOR SPF50 AVENE 30 ML.,28.8,9600.0,l,960.0,l,referencia x10 frente al tamaño del nombre
+M2_4aa8f54806afb71d5990dd0f3c3255eb,historico,AGUA MICELAR PARA PIELES SENSIBLES BIODERMA 500 ML.,12.9,258.0,l,25.8,l,referencia x10 frente al tamaño del nombre
+M2_2e414467a40a358058c78b2a4b41ab19,historico,"CERVEZA SAN MIGUEL MAGNA TIPO LAGER TOSTADA 0,0 SIN ALCOHOL LATA 33 CL.",0.69,20.91,l,2.091,l,referencia x10 frente al tamaño del nombre
+M2_c36ac9113f28b34a97f0d710733bc4e8,historico,CHAMPU ANTICASPA PREVENCION CAIDA CON CAFEINA 7 EN 1 BENEFICIOS H&S 500 ML.,7.85,157.0,l,15.7,l,referencia x10 frente al tamaño del nombre
+M2_f389045e0132a5ace13e5756a3dd5bc6,historico,CREMA HIDRATANTE PH5 PARA PIELES SENSIBLES EUCERIN 100 ML.,20.4,2040.0,l,204.0,l,referencia x10 frente al tamaño del nombre
+M2_2cee6b23b46f20fb2f643a6f3b82e7fd,historico,ENJUAGUE BUCAL PARA UN ALIENTO SEGURO CB12 250 ML.,16.55,662.0,l,66.2,l,referencia x10 frente al tamaño del nombre
+M2_1721a0670cdee865d478fb45cee6c449,historico,ENJUAGUE BUCAL PROTECTOR DE ENCIAS CONTRA LA GINGIVITIS MERIDOL 400 ML.,9.35,233.7,l,23.37,l,referencia x10 frente al tamaño del nombre
+M2_fa8378da0d7cd82666525b655da1b229,historico,GEL DE DUCHA LECHE Y MIEL NB PALMOLIVE 550 ML.,2.25,40.9,l,4.09,l,referencia x10 frente al tamaño del nombre
+M2_759d064dd0ec33fba1821d2ed7e405d7,historico,JABON DE MANOS PERFUME MANZANA CARREFOUR KIDS 500 ML.,1.15,23.0,l,2.3,l,referencia x10 frente al tamaño del nombre
+M2_4ee8c4c5b3894a9a626b0f901122a3a4,historico,LOCION HIDRATANTE ENRIQUECIDA CORPORAL PH5 PARA PIELES SENSIBLES Y SECAS EUCERIN 400 ML.,15.35,383.7,l,38.37,l,referencia x10 frente al tamaño del nombre
+M2_12c6cf8702c16122346e012fca0fae8f,historico,POST PICADURAS ROLL ON TECSANIA 10 ML.,3.5,3500.0,l,350.0,l,referencia x10 frente al tamaño del nombre
+M2_f443ec3d3a2cde3773012b1f6c9b138c,historico,SPRAY BUCAL AIR-LIFT 15 ML.,5.05,3366.7,l,336.67,l,referencia x10 frente al tamaño del nombre
+M2_VC4AECOMM-782210,septiembre,CHAMPU SUAVE ALMENDRA Y VAINILLA SOFT CARREFOUR 1 L.,1.35,13.5,l,1.35,l,referencia x10 frente al tamaño del nombre
+M2_VC4AECOMM-217962,septiembre,CONTORNO DE OJOS Q10 CARREFOUR SOFT 15 ML.,2.89,1926.7,l,192.67,l,referencia x10 frente al tamaño del nombre
+M3_35277bfe32283e5e253fb60da884616f,historico,CARMENCITA NUEZ MOSCADA MOLIDA FRASCO 50 GR,2.45,490.0,kg,49.0,kg,referencia x10 frente al tamaño del nombre
+M2_c7c9b04359ac4d0d091fdc1926c49633,historico,ABONO AZUL UNIVERSAL NOVATEC 1KG.,4.95,4950.0,kg,4.95,kg,referencia x1000 frente al tamaño del nombre
+M3_86e547c9045faa9ae517476e92aca39b,historico,FACUNDO PIPAS BLANQUILLAS BOLSA 140 GR,2.19,15642.86,kg,15.6429,kg,referencia x1000 frente al tamaño del nombre
+M3_766717e0f3409308cc42190d993f7577,historico,FILIPINOS ROSCOS DE GALLETA CON CHOCOLATE BLANCO PAQUETE 128 GR,1.2,12903.23,kg,12.9032,kg,referencia x1000 frente al tamaño del nombre
+M3_dia_d8fd03400697,julio,ESPAGUETIS N.º 3 GALLO 400 G,1.0,0.3333,kg,2.5,kg,referencia incoherente con el tamaño del nombre (400 g)
+M3_dia_5ccd7b44181e,julio,FIDEO N.º 4 GALLO 450 G,1.23,0.3075,kg,2.7333,kg,referencia incoherente con el tamaño del nombre (450 g)
+M2_4437e8ea781b6d5208af1fb4c266b34c,historico,VITA VERDE HENO + DIENTE DE LEON VITAKRAFT 500G,6.95,13.9,ud,13.9,kg,unidad 'ud' con valor por kg
+M2_f19fad32cd2bded51bce0cf13d7d933a,historico,COMIDA HUMEDA SELECCION PESCADOS EN SALSA PARA GATOS SHEBA SELEZIONE PACK DE 4 UNIDADES DE 85 G.,2.49,7.32,ud,7.32,kg,unidad 'ud' con valor por kg
+M2_720862177,septiembre,COMIDA HUMEDA SELECCION PESCADOS EN SALSA PARA GATOS SHEBA SELEZIONE PACK DE 4 UNIDADES DE 85 G.,3.49,10.26,ud,10.26,kg,unidad 'ud' con valor por kg
+M2_a9fce30b304ea3c2873a08edc5f77f82,historico,PASTA DE MALTA 100 G,3.99,39.9,ud,39.9,kg,unidad 'ud' con valor por kg
+M2_5df4a607d31a2512333c92a9fbffd61f,historico,BARRITAS DE HUEVO Y SEMILLA PARA CANARIOS 2 UNIDADES 54 G.,1.38,12.78,ud,12.78,kg,unidad 'ud' con valor por kg
+M2_deb0f04e94bd6ccdaa3a688d7e210135,historico,CEREALES RELLENOS DE CACAO Y AVELLANAS CARREFOUR SIN GLUTEN 400 G.,2.1,5.25,ud,5.25,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-235375,agosto,ENDIVIA CARREFOUR 350 G,1.7,4.86,ud,4.86,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-235375,septiembre,ENDIVIA CARREFOUR 350 G,1.7,4.86,ud,4.86,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-517056,agosto,COMIDA HUMEDA BOCADITOS EN SALSA PARA GATOS SUPREM CARREFOUR PACK DE 4 SOBRES DE 85 G.,1.75,5.15,ud,5.15,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-517057,agosto,COMIDA HUMEDA BOCADITOS EN SALSA DE SALMON PARA GATO JUNIOR EXPERT CARREFOUR PACK DE 4 SOBRES DE 85 G.,2.3,6.76,ud,6.76,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-517057,septiembre,COMIDA HUMEDA BOCADITOS EN SALSA DE SALMON PARA GATO JUNIOR EXPERT CARREFOUR PACK DE 4 SOBRES DE 85 G.,2.3,6.76,ud,6.76,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-517078,agosto,COMIDA HUMEDA BOCADITOS EN SALSA CHEF PARA GATOS SUPREM CARREFOUR 12 SOBRES DE 85 G,1.75,5.15,ud,5.15,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-385458,septiembre,FILETES DE MELVA EN ACEITE DE OLIVA TEJERO 60 G.,2.99,49.83,ud,49.83,kg,unidad 'ud' con valor por kg
+M2_4ae89167656032374a401061504817e1,historico,CREMA FACIAL DE DIA ANTIARRUGAS Q10 CARREFOUR SOFT 50 ML.,3.1,6.2,ud,62.0,l,unidad 'ud' con valor por 100 ml
+M1_15768,julio,HUEVOS DE GALLINAS CAMPERAS,3.35,0.0233,ud,0.28,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_30167,julio,HUEVOS,5.6,0.0192,ud,0.23,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31010,julio,HUEVOS COCIDOS,2.2,0.0308,ud,0.37,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31011,julio,HUEVOS DE CODORNIZ,1.85,0.0083,ud,0.1,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31310,julio,HUEVOS DE GALLINAS CAMPERAS,1.95,0.0275,ud,0.33,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31504,julio,HUEVOS GRANDES L,3.2,0.0225,ud,0.27,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31505,julio,HUEVOS MEDIANOS M,3,0.0208,ud,0.25,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31540,julio,HUEVOS GRANDES L,1.8,0.025,ud,0.3,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31592,julio,HUEVOS SUPER GRANDES XL,4.3,0.03,ud,0.36,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_15768,septiembre,HUEVOS DE GALLINAS CAMPERAS,3.35,0.0233,ud,0.28,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_30167,septiembre,HUEVOS,5.25,0.0183,ud,0.22,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31010,septiembre,HUEVOS COCIDOS,2.2,0.0308,ud,0.37,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31011,septiembre,HUEVOS DE CODORNIZ,1.85,0.0083,ud,0.1,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31310,septiembre,HUEVOS DE GALLINAS CAMPERAS,1.95,0.0275,ud,0.33,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31504,septiembre,HUEVOS GRANDES L,3.05,0.0208,ud,0.25,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31505,septiembre,HUEVOS MEDIANOS M,2.85,0.02,ud,0.24,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31540,septiembre,HUEVOS GRANDES L,1.8,0.025,ud,0.3,ud,huevos: referencia por huevo dividida otra vez entre 12
+M1_31592,septiembre,HUEVOS SUPER GRANDES XL,4.3,0.03,ud,0.36,ud,huevos: referencia por huevo dividida otra vez entre 12
+M3_dia_1453f13a9bff,septiembre,HUEVOS GRANDES L DE GALLINAS CRIADAS EN SUELO DIA 12 UNIDADES,3.05,3.05,ud,0.2542,ud,huevos: referencia por docena con unidad ud
+M3_dia_19f2b5ab13ac,septiembre,HUEVOS CAMPEROS MEDIANOS/GRANDES M/L DIA 10 UNIDADES,3,3.6,ud,0.3,ud,huevos: referencia por docena con unidad ud
+M3_dia_1dae42243d70,septiembre,HUEVOS MEDIANOS/GRANDES M/L DE GALLINAS CRIADAS EN EL SUELO DIA 12 UNIDADES,3.49,3.49,ud,0.2908,ud,huevos: referencia por docena con unidad ud
+M3_dia_1e1b55d856ce,septiembre,HUEVOS GRANDES L DIA 18 UNIDADES,4.39,2.93,ud,0.2442,ud,huevos: referencia por docena con unidad ud
+M3_dia_380565f89102,septiembre,HUEVOS MEDIANOS M DIA 24 UNIDADES,5.25,2.63,ud,0.2192,ud,huevos: referencia por docena con unidad ud
+M3_dia_4e1ed2dacbea,septiembre,HUEVOS MEDIANOS M DE GALLINAS CRIADAS EN SUELO DIA 12 UNIDADES,2.85,2.85,ud,0.2375,ud,huevos: referencia por docena con unidad ud
+M3_dia_7bb8b7a642de,septiembre,HUEVOS ECOLOGICOS GRANDES/MEDIANOS M/L DIA 6 UNIDADES,2.95,5.9,ud,0.4917,ud,huevos: referencia por docena con unidad ud
+M3_dia_ae282db87d6e,septiembre,HUEVOS MEDIANOS/GRANDES M/L MAIZ GRUPO DE LUCAS 12 UNIDADES,3.69,3.69,ud,0.3075,ud,huevos: referencia por docena con unidad ud
+M3_dia_b52ffa55ebfb,septiembre,HUEVOS CAMPEROS PAZO DE VILANE 12 UNIDADES,4.69,4.69,ud,0.3908,ud,huevos: referencia por docena con unidad ud
+M3_dia_bfee4295cae7,septiembre,HUEVOS EXTRAGRANDES L/XL DE GALLINAS CRIADAS EN SUELO DIA 6 UNIDADES,2.2,4.4,ud,0.3667,ud,huevos: referencia por docena con unidad ud
+M3_dia_1453f13a9bff,octubre,HUEVOS GRANDES L DE GALLINAS CRIADAS EN SUELO DIA 12 UNIDADES,3.05,3.05,ud,0.2542,ud,huevos: referencia por docena con unidad ud
+M3_dia_19f2b5ab13ac,octubre,HUEVOS CAMPEROS MEDIANOS/GRANDES M/L DIA 10 UNIDADES,3,3.6,ud,0.3,ud,huevos: referencia por docena con unidad ud
+M3_dia_1dae42243d70,octubre,HUEVOS MEDIANOS/GRANDES M/L DE GALLINAS CRIADAS EN EL SUELO DIA 12 UNIDADES,3.49,3.49,ud,0.2908,ud,huevos: referencia por docena con unidad ud
+M3_dia_1e1b55d856ce,octubre,HUEVOS GRANDES L DIA 18 UNIDADES,4.39,2.93,ud,0.2442,ud,huevos: referencia por docena con unidad ud
+M3_dia_380565f89102,octubre,HUEVOS MEDIANOS M DIA 24 UNIDADES,5.25,2.63,ud,0.2192,ud,huevos: referencia por docena con unidad ud
+M3_dia_4e1ed2dacbea,octubre,HUEVOS MEDIANOS M DE GALLINAS CRIADAS EN SUELO DIA 12 UNIDADES,2.85,2.85,ud,0.2375,ud,huevos: referencia por docena con unidad ud
+M3_dia_7bb8b7a642de,octubre,HUEVOS ECOLOGICOS GRANDES/MEDIANOS M/L DIA 6 UNIDADES,2.95,5.9,ud,0.4917,ud,huevos: referencia por docena con unidad ud
+M3_dia_ae282db87d6e,octubre,HUEVOS MEDIANOS/GRANDES M/L MAIZ GRUPO DE LUCAS 12 UNIDADES,3.69,3.69,ud,0.3075,ud,huevos: referencia por docena con unidad ud
+M3_dia_b52ffa55ebfb,octubre,HUEVOS CAMPEROS PAZO DE VILANE 12 UNIDADES,4.69,4.69,ud,0.3908,ud,huevos: referencia por docena con unidad ud
+M3_dia_bfee4295cae7,octubre,HUEVOS EXTRAGRANDES L/XL DE GALLINAS CRIADAS EN SUELO DIA 6 UNIDADES,2.2,4.4,ud,0.3667,ud,huevos: referencia por docena con unidad ud
+M3_dia_06491f659b52,septiembre,PAÑALES 13-20 KG TALLA 5 DIA PLANETA BEBE 40 UNIDADES,7.78,0.19,kg,0.19,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_1eb1a22f9257,septiembre,PAÑALES DE AGUA BAÑADOR TALLA S 8-15 KG DIA PLANETA BEBE 6 UNIDADES,2.95,0.49,kg,0.49,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_25c1ed0658b0,septiembre,PAÑALES 12-17 KG TALLA 5 DODOT 56 UNIDADES,18.95,0.34,kg,0.34,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_50519d1121f4,septiembre,PAÑALES 4-8 KG TALLA 2 DODOT 58 UNIDADES,20.95,0.36,kg,0.36,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_65ea13e4badb,septiembre,PAÑALES PANTS 13-20 KG TALLA L DIA PLANETA BEBE 20 UNIDADES,6.45,0.32,kg,0.32,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_729fd82e22ff,septiembre,PAÑALES 8-15 KG TALLA 4 DIA PLANETA BEBE 44 UNIDADES,8.3,0.19,kg,0.19,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_a235e88a3436,septiembre,PAÑALES DE AGUA BAÑADOR TALLA M 13-20 KG DIA PLANETA BEBE 6 UNIDADES,2.95,0.49,kg,0.49,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_d3283e80b8c0,septiembre,PAÑALES 14-20 KG TALLA 6 DODOT 48 UNIDADES,18.95,0.39,kg,0.39,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_e67fc7f301ef,septiembre,PAÑALES 10-15 KG TALLA 4 DODOT 62 UNIDADES,18.95,0.31,kg,0.31,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_06491f659b52,octubre,PAÑALES 13-20 KG TALLA 5 DIA PLANETA BEBE 40 UNIDADES,7.78,0.19,kg,0.19,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_12134da72607,octubre,PAÑALES 3-6 KG TALLA 2 HUGGIES EXTRA CARE 24 UNIDADES,7.99,0.33,kg,0.33,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_25c1ed0658b0,octubre,PAÑALES 12-17 KG TALLA 5 DODOT 56 UNIDADES,18.95,0.34,kg,0.34,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_3628b6484686,octubre,PAÑALES 8-16 KG TALLA 4 HUGGIES EXTRA CARE 33 UNIDADES,16.99,0.51,kg,0.51,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_48ca326d9d87,octubre,PAÑALES PANTS 9-14 KG TALLA 4 HUGGIES EXTRA CARE 26 UNIDADES,17.99,0.69,kg,0.69,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_50519d1121f4,octubre,PAÑALES 4-8 KG TALLA 2 DODOT 58 UNIDADES,20.95,0.36,kg,0.36,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_51c01c5324ec,octubre,PAÑALES PANTS 8-15 KG TALLA M DIA PLANETA BEBE 22 UNIDADES,6.39,0.29,kg,0.29,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_65ea13e4badb,octubre,PAÑALES PANTS 13-20 KG TALLA L DIA PLANETA BEBE 20 UNIDADES,5.75,0.29,kg,0.29,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_729fd82e22ff,octubre,PAÑALES 8-15 KG TALLA 4 DIA PLANETA BEBE 44 UNIDADES,7.35,0.17,kg,0.17,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_7837f5efda7f,octubre,PAÑALES 4-9 KG TALLA 3 DIA PLANETA BEBE 50 UNIDADES,7.9,0.16,kg,0.16,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_9b9275adcda0,octubre,PAÑALES 6-10 KG TALLA 3 HUGGIES EXTRA CARE 40 UNIDADES,16.99,0.42,kg,0.42,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_a235e88a3436,octubre,PAÑALES DE AGUA BAÑADOR TALLA M 13-20 KG DIA PLANETA BEBE 6 UNIDADES,2.95,0.49,kg,0.49,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_eab208d18acc,octubre,PAÑALES PANTS 15-25 KG TALLA 6 HUGGIES EXTRA CARE 22 UNIDADES,17.99,0.82,kg,0.82,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_f43335aa1e70,octubre,PAÑALES 2-5 KG TALLA 1 DIA PLANETA BEBE 24 UNIDADES,4.4,0.18,kg,0.18,ud,unidad 'kg' sacada de la talla del pañal: el valor es por unidad
+M3_dia_8fb4dc1f4804,septiembre,BERENJENA UNIDAD,0.69,2.3,ud,2.3,kg,unidad 'ud' con valor por kg
+M3_dia_8fb4dc1f4804,octubre,BERENJENA UNIDAD,0.79,2.63,ud,2.63,kg,unidad 'ud' con valor por kg
+M3_dia_b20129eec49d,septiembre,PUERRO UNIDAD,0.79,3.95,ud,3.95,kg,unidad 'ud' con valor por kg
+M3_dia_b20129eec49d,octubre,PUERRO UNIDAD,0.89,4.45,ud,4.45,kg,unidad 'ud' con valor por kg
+M3_dia_1e0d56c74f4c,octubre,AGUACATE LIGHT UNIDAD,2.69,5.98,ud,5.98,kg,unidad 'ud' con valor por kg
+M3_dia_dedf744447b5,octubre,PEPINO HOLANDES 1 UNIDAD,0.79,2.26,ud,2.26,kg,unidad 'ud' con valor por kg
+M3_dia_ac5ef3abd3c4,septiembre,MANGO BANDEJA 2 UNIDADES,2.29,3.82,ud,3.82,kg,unidad 'ud' con valor por kg
+M3_dia_ac5ef3abd3c4,octubre,MANGO BANDEJA 2 UNIDADES,2.49,4.15,ud,4.15,kg,unidad 'ud' con valor por kg
+M2_VC4AECOMM-601260,agosto,"SURTIDO DE ENSAIMADAS, CROISSANT Y TRIANGULOS 550 G",4.99,4990,kg,9.0727,kg,referencia x1000 frente al tamaño del nombre
+M2_d379db4b4fad5368d33d17477bed169b,historico,"CERVEZA SAN MIGUEL MAGNA TOSTADA 0,0 ALCOHOL PACK 12 LATAS 33 CL.",7.65,19.32,l,1.9318,l,referencia x10 frente al tamaño del nombre
+M2_prod261178,septiembre,ZUMO ROMANTICS DETOX GINGER BOTELLA 50 CL.,1.79,29.83,l,3.58,l,referencia incoherente con el tamaño del nombre (50 cl)
+M2_VC4AECOMM-512503,septiembre,AGAR CALNORT PACK DE 8 UNIDADES DE 16 G.,1.45,90.62,kg,11.3281,kg,referencia calculada sobre una sola unidad del pack
+M2_849000346,septiembre,LECHE FERMENTADA AZUCARADA NATURAL CARREFOUR NO LACTOSA SIN LACTOSA PACK DE 4 UNIDADES DE 125 G.,1.42,11.36,kg,2.84,kg,referencia calculada sobre una sola unidad del pack
+M2_4711bb37bf9e7fc5959023b289c105e0,historico,COMIDA HUMEDA SABOR ATUN PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.09,54.21,kg,13.5526,kg,referencia calculada sobre una sola unidad del pack
+M2_474f67b8d8ecb56f9eeab7b7913e0d84,historico,COMIDA HUMEDA SABOR CARNE PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.09,54.21,kg,13.5526,kg,referencia calculada sobre una sola unidad del pack
+M2_648bd65d3cfd62b893cd90d09572aaea,historico,COMIDA HUMEDA SABOR POLLO PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.09,54.21,kg,13.5526,kg,referencia calculada sobre una sola unidad del pack
+M2_ef42a0522024f3dccbfcbf0adc5646f6,historico,COMIDA HUMEDA DE MOUSSE CON SALMON PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.09,54.21,kg,13.5526,kg,referencia calculada sobre una sola unidad del pack
+M2_VC4AECOMM-651269,agosto,COMIDA HUMEDA SABOR POLLO PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.59,62.98,kg,15.7456,kg,referencia calculada sobre una sola unidad del pack
+M2_VC4AECOMM-651274,agosto,COMIDA HUMEDA SABOR ATUN PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.59,62.98,kg,15.7456,kg,referencia calculada sobre una sola unidad del pack
+M2_VC4AECOMM-651268,septiembre,COMIDA HUMEDA DE MOUSSE CON SALMON PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.59,62.98,kg,15.7456,kg,referencia calculada sobre una sola unidad del pack
+M2_VC4AECOMM-651273,septiembre,COMIDA HUMEDA SABOR CARNE PARA GATO ADULTO PURINA GOURMET 4X57 G.,3.59,62.98,kg,15.7456,kg,referencia calculada sobre una sola unidad del pack
+M2_836506945,septiembre,GEL LIMPIADOR DE POROS Y EXFOLIANTE FACIAL 3 EN 1 SKIN ACTIVE PURE ACTIVE CARBON GARNIER 150 ML.,6.59,131.8,l,43.9333,l,referencia incoherente con el tamaño del nombre (150 ml)
+M2_832204938,agosto,SNACK STICK MINI POLLO CON HIERBA PARA GATO ADULTO CAT STICK VITAKRAFT 3X18G.,0.99,55,kg,18.3333,kg,referencia calculada sobre una sola unidad del pack
+M2_VC4AECOMM-387072,agosto,CARAMELO DURO SABOR MIEL Y LIMON SIN AZUCAR DAMEL PACK 3 UNIDADES DE 93 G.,1.81,19.46,kg,6.4875,kg,referencia calculada sobre una sola unidad del pack
+M2_VC4AECOMM-702411,agosto,CREMA SOLAR FACIAL REFRESCANTE SPF50 DENIAL GARNIER 40 ML.,15.99,40,l,399.75,l,referencia x10 frente al tamaño del nombre
+M2_prod880719,agosto,PEGAMENTO 60 SEGUNDOS PEGAMENTO UNIVERSAL MULTIMATERIALES LOCTITE 20 G,11.49,57.45,kg,574.5,kg,referencia x10 frente al tamaño del nombre
+M2_768503576,septiembre,APERITIVO DE MAIZ GREFUTUBO GREFUSA SIN GLUTEN 95 G.,1.52,1.6,kg,16,kg,referencia x10 frente al tamaño del nombre
+M2_prod62561,septiembre,CHOPPED DE PAVO EN LONCHAS CAMPOFRIO SIN GLUTEN 95 G.,0.99,1.04,kg,10.4211,kg,referencia x10 frente al tamaño del nombre
+M2_VC4AECOMM-649461,agosto,BODY SPRAY GARBY'S DOLLHOUSE 20 ML.,5.69,28.4,l,284.5,l,referencia x10 frente al tamaño del nombre
+M2_VC4AECOMM-649461,septiembre,BODY SPRAY GARBY'S DOLLHOUSE 20 ML.,6.09,30.4,l,304.5,l,referencia x10 frente al tamaño del nombre
+M2_c988fc3e93a88181ccdc5c32e4282e96,historico,BARRITA DE CHOCOLATE SALADO ALTA EN PROTEINAS VEGAN WEIDER 35 G.,1.44,4.11,kg,41.1429,kg,referencia x10 frente al tamaño del nombre
+M3_dia_5232715a072d,julio,PLUMAS N.º 6 GALLO 400 G,1,166.666667,kg,2.5,kg,referencia incoherente con el tamaño del nombre (400 g)
+M3_dia_fe56e0ab92b0,julio,"TORTITAS DE MAIZ SABOR BARBACOA BICENTURY 123,5 G",2.45,490,kg,19.8381,kg,"referencia incoherente con el tamaño del nombre (123,5 g)"
+M3_dia_eaf731962212,julio,FIDEO N.º 1 GALLO 400 G,1.15,1.15,kg,2.875,kg,referencia incoherente con el tamaño del nombre (400 g)
+M3_dia_1c963396428f,julio,FIDEO N.º 1 GALLO 450 G,1.39,1.39,kg,3.0889,kg,referencia incoherente con el tamaño del nombre (450 g)
+M3_dia_8c6712943011,julio,"FUZE TEA DE MARACUYA 1,5 L",1.99,0.398,l,1.3267,l,"referencia incoherente con el tamaño del nombre (1,5 l)"
+M3_dia_a6612eee429c,julio,"TINTO DE VERANO CON VERMUT SANDEVID 1,5 L",1.99,0.398,l,1.3267,l,"referencia incoherente con el tamaño del nombre (1,5 l)"
+M3_dia_8f953368acbc,julio,"TORTILLA DE PATATA ESTILO TRADICIONAL CON CEBOLLA SELECCION DE DIA 1,3 KG",7.99,2.663333,kg,6.1462,kg,"referencia incoherente con el tamaño del nombre (1,3 kg)"
+M3_dia_f146d83e9bb9,julio,GALLETAS HOOKIES TUESTIS GULLON CAJA 400 + 200 G GRATIS,1.25,6.25,kg,2.0833,kg,referencia incoherente con el tamaño del nombre (600 g)
+M3_dia_62a1d4e15077,septiembre,PATE A LA TRUFA LA PIARA 2 X 75 G,1,3.33,kg,6.6667,kg,referencia incoherente con el tamaño del nombre (2 x 75 g)
+M3_dia_62a1d4e15077,octubre,PATE A LA TRUFA LA PIARA 2 X 75 G,1,3.33,kg,6.6667,kg,referencia incoherente con el tamaño del nombre (2 x 75 g)
+M3_dia_c78d7b68f44e,septiembre,HALLS CITRICOS MIX SIN AZUCAR 32 G,1,3.13,kg,31.25,kg,referencia x10 frente al tamaño del nombre
+M3_dia_c78d7b68f44e,octubre,HALLS CITRICOS MIX SIN AZUCAR 32 G,1,3.13,kg,31.25,kg,referencia x10 frente al tamaño del nombre
+M3_dia_a5403686b47c,septiembre,BARRITA DE CHOCOLATE CON LECHE FLAKE CADBURY 32 G,1.49,4.66,kg,46.5625,kg,referencia x10 frente al tamaño del nombre
+M3_dia_ef33ae7d654f,septiembre,SAZONADOR PARA FAJITAS MIX AIR FRYER MAGGI 27 G,1.39,5.15,kg,51.4815,kg,referencia x10 frente al tamaño del nombre
+M3_dia_aa36a11ba058,septiembre,TORTITAS DE ARROZ INTEGRAL CON CHOCOLATE NEGRO BICENTURY 130 G,2.95,2.27,kg,22.6923,kg,referencia x10 frente al tamaño del nombre
+M3_dia_aa36a11ba058,octubre,TORTITAS DE ARROZ INTEGRAL CON CHOCOLATE NEGRO BICENTURY 130 G,2.85,2.19,kg,21.9231,kg,referencia x10 frente al tamaño del nombre
+M3_dia_4f26b545a10d,septiembre,SNACK INFANTIL DE MAIZ Y AVENA PUFFS HERO 25 G,1.29,5.16,kg,51.6,kg,referencia x10 frente al tamaño del nombre
+M3_dia_4f26b545a10d,octubre,SNACK INFANTIL DE MAIZ Y AVENA PUFFS HERO 25 G,1.62,6.48,kg,64.8,kg,referencia x10 frente al tamaño del nombre
+M3_dia_80e62ab5fea3,septiembre,AGUA DE COLONIA INFANTIL DIA PLANETA BEBE 100 ML,2.5,2.5,l,25,l,referencia x10 frente al tamaño del nombre
+M3_dia_80e62ab5fea3,octubre,AGUA DE COLONIA INFANTIL DIA PLANETA BEBE 100 ML,2.5,2.5,l,25,l,referencia x10 frente al tamaño del nombre
+M3_dia_c798399fddb6,octubre,AGUA DE COLONIA INFANTIL DIA PLANETA BEBE 750 ML,1.75,0.23,l,2.3333,l,referencia x10 frente al tamaño del nombre
+M3_dia_82bb4b8d8d12,septiembre,CHEETOS GUSTOSINES 25 G,0.5,2,kg,20,kg,referencia x10 frente al tamaño del nombre
+M3_dia_82bb4b8d8d12,octubre,CHEETOS GUSTOSINES 25 G,0.5,2,kg,20,kg,referencia x10 frente al tamaño del nombre
+M3_dia_ac334c4326ae,septiembre,DORITOS TEX-MEX 50 G,1,2,kg,20,kg,referencia x10 frente al tamaño del nombre
+M3_dia_ac334c4326ae,octubre,DORITOS TEX-MEX 50 G,1,2,kg,20,kg,referencia x10 frente al tamaño del nombre
+M3_dia_bf071303d1b2,septiembre,GEL Y CHAMPU INFANTIL DIA PLANETA BEBE 500 ML,1.9,0.38,l,3.8,l,referencia x10 frente al tamaño del nombre
+M3_dia_9a67720cb470,septiembre,SALSA AGRIDULCE MAGGI 355 G,2.39,0.67,kg,6.7324,kg,referencia x10 frente al tamaño del nombre
+M3_dia_9a67720cb470,octubre,SALSA AGRIDULCE MAGGI 355 G,2.39,0.67,kg,6.7324,kg,referencia x10 frente al tamaño del nombre
+M3_dia_cc6ad94d059a,septiembre,SANDWICH LOTUS BISCUIT 4 X 43 G,3.99,1,kg,23.1977,kg,referencia incoherente con el tamaño del nombre (4 x 43 g)
+M3_dia_76a1cda4d1e8,septiembre,CONO CHUCHES CELEBRACION SIN GLUTEN MIDEL 60 G,1.25,0.02,kg,20.8333,kg,referencia x1000 frente al tamaño del nombre
+M3_dia_76a1cda4d1e8,octubre,CONO CHUCHES CELEBRACION SIN GLUTEN MIDEL 60 G,1.25,0.02,kg,20.8333,kg,referencia x1000 frente al tamaño del nombre
+M3_2b863ac1ebbed62968332769c0203905,historico,"SAFRINA AZAFRAN EN HEBRAS 0,375 GR",1.79,4.77,kg,4773.3333,kg,referencia x1000 frente al tamaño del nombre
